@@ -1,0 +1,6 @@
+ID_Solicitud,Fecha_Solicitud,Edad,Genero,Ciudad,Estado_Civil,Nivel_Educativo,Tipo_Empleo,Tipo_Vivienda,Dependientes,Ingreso_Mensual,Antiguedad_Laboral_Anos,Monto_Solicitado,Plazo_Meses,Cuota_Estimada,Relacion_Deuda_Ingreso,Score_Crediticio,Historial_Crediticio,Mora_Reciente,Numero_Creditos_Activos,Ahorro_Promedio,Producto
+NSOL-00001,2026-08-01,29,Femenino,Tegucigalpa,Soltero,Universitario,Asalariado,Familiar,0,41000,3.2,250000,48,6350,45.12,680,Bueno,0,2,3200,Prestamo Personal
+NSOL-00002,2026-08-02,42,Masculino,San Pedro Sula,Casado,Postgrado,Independiente,Propia,1,83000,12.0,520000,60,9400,32.44,745,Excelente,0,1,6000,Prestamo Vivienda
+NSOL-00003,2026-08-03,34,Femenino,Choloma,Union Libre,Tecnico,Asalariado,Alquilada,2,19000,2.8,120000,36,4300,61.45,615,Regular,1,2,2700,Tarjeta Credito
+NSOL-00004,2026-08-04,51,Masculino,La Ceiba,Casado,Universitario,Empleado Publico,Propia,0,69000,22.1,415000,48,9500,41.98,788,Excelente,0,1,7000,Prestamo Vehiculo
+NSOL-00005,2026-08-05,27,Femenino,Puerto Cortes,Soltero,Secundaria,Asalariado,Alquilada,1,16000,1.1,90000,24,3800,76.45,590,Regular,2,3,1600,Prestamo Personal
